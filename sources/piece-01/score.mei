@@ -23,6 +23,9 @@
             <application version="1" xml:id="lets-encode">
                <name xml:id="name-1">Let's Encode!</name>
             </application>
+            <application xml:id="app-uploaded-encoding">
+               <name>Uploaded encoding</name>
+            </application>
          </appInfo>
       </encodingDesc>
       <manifestationList xml:id="manifestationList-1">
@@ -95,67 +98,44 @@
                <scoreDef xml:id="scoreDef-1">
                   <staffGrp xml:id="scoreDef-1-staffGrp-1">
                      <staffDef xml:id="scoreDef-1-staffDef-1" n="1" lines="5" clef.shape="G" clef.line="2" meter.count="4" meter.unit="4"/>
+                     <staffDef xml:id="scoreDef-1-staffDef-2" n="2" lines="5" clef.shape="F" clef.line="4" meter.count="4" meter.unit="4"/>
                   </staffGrp>
                </scoreDef>
                <section xml:id="section-1">
-                  <pb xml:id="pb-1" n="1" facs="#surface-1"/>
-                  <measure xml:id="measure-1" n="1" facs="#zone-1-1">
-                     <staff xml:id="measure-1-staff-1" n="1">
-                        <layer xml:id="measure-1-layer-1" n="1">
-                           <mRest xml:id="measure-1-mRest-1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-2" n="2" facs="#zone-1-2">
-                     <staff xml:id="measure-2-staff-1" n="1">
-                        <layer xml:id="measure-2-layer-1" n="1">
-                           <mRest xml:id="measure-2-mRest-1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-3" n="3" facs="#zone-1-3">
-                     <staff xml:id="measure-3-staff-1" n="1">
-                        <layer xml:id="measure-3-layer-1" n="1">
-                           <mRest xml:id="measure-3-mRest-1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-4" n="4" facs="#zone-1-4">
-                     <staff xml:id="measure-4-staff-1" n="1">
-                        <layer xml:id="measure-4-layer-1" n="1">
-                           <mRest xml:id="measure-4-mRest-1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <sb xml:id="sb-1-5" n="1"/>
-                  <measure xml:id="measure-5" n="5" facs="#zone-1-5">
-                     <staff xml:id="measure-5-staff-1" n="1">
-                        <layer xml:id="measure-5-layer-1" n="1">
-                           <mRest xml:id="measure-5-mRest-1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-6" n="6" facs="#zone-1-6">
-                     <staff xml:id="measure-6-staff-1" n="1">
-                        <layer xml:id="measure-6-layer-1" n="1">
-                           <mRest xml:id="measure-6-mRest-1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-7" n="7" facs="#zone-1-7">
-                     <staff xml:id="measure-7-staff-1" n="1">
-                        <layer xml:id="measure-7-layer-1" n="1">
-                           <mRest xml:id="measure-7-mRest-1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-8" n="8" facs="#zone-1-8">
-                     <staff xml:id="measure-8-staff-1" n="1">
-                        <layer xml:id="measure-8-layer-1" n="1">
-                           <mRest xml:id="measure-8-mRest-1"/>
-                        </layer>
-                     </staff>
-                  </measure>
+               <pb xml:id="pb-1" n="1" facs="#surface-1"/>
+               <measure xml:id="measure-1" n="1" facs="#zone-1-1">
+                  <staff xml:id="u-staff-1" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-1" n="1"><note xml:id="u-note-1" dur="4" oct="5" pname="c"/><note xml:id="u-note-2" dur="4" oct="5" pname="e"/><note xml:id="u-note-3" dur="4" oct="5" pname="g"/><note xml:id="u-note-4" dur="4" oct="5" pname="b"/></layer></staff>
+                  <staff xml:id="u-staff-2" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-2" n="1"><note xml:id="u-note-5" dur="4" oct="3" pname="e"/><note xml:id="u-note-6" dur="4" oct="3" pname="g"/><note xml:id="u-note-7" dur="4" oct="3" pname="b"/><note xml:id="u-note-8" dur="4" oct="3" pname="d"/></layer></staff>
+               </measure>
+               <measure xml:id="measure-2" n="2" facs="#zone-1-2">
+                  <staff xml:id="u-staff-3" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-3" n="1"><note xml:id="u-note-9" dur="4" oct="5" pname="d"/><note xml:id="u-note-10" dur="4" oct="5" pname="f"/><note xml:id="u-note-11" dur="4" oct="5" pname="a"/><note xml:id="u-note-12" dur="4" oct="5" pname="c"/></layer></staff>
+                  <staff xml:id="u-staff-4" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-4" n="1"><note xml:id="u-note-13" dur="4" oct="3" pname="f"/><note xml:id="u-note-14" dur="4" oct="3" pname="a"/><note xml:id="u-note-15" dur="4" oct="3" pname="c"/><note xml:id="u-note-16" dur="4" oct="3" pname="e"/></layer></staff>
+               </measure>
+               <measure xml:id="measure-3" n="3" facs="#zone-1-3">
+                  <staff xml:id="u-staff-5" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-5" n="1"><note xml:id="u-note-17" dur="4" oct="5" pname="e"/><note xml:id="u-note-18" dur="4" oct="5" pname="g"/><note xml:id="u-note-19" dur="4" oct="5" pname="b"/><note xml:id="u-note-20" dur="4" oct="5" pname="d"/></layer></staff>
+                  <staff xml:id="u-staff-6" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-6" n="1"><note xml:id="u-note-21" dur="4" oct="3" pname="g"/><note xml:id="u-note-22" dur="4" oct="3" pname="b"/><note xml:id="u-note-23" dur="4" oct="3" pname="d"/><note xml:id="u-note-24" dur="4" oct="3" pname="f"/></layer></staff>
+               </measure>
+               <measure xml:id="measure-4" n="4" facs="#zone-1-4">
+                  <staff xml:id="u-staff-7" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-7" n="1"><note xml:id="u-note-25" dur="4" oct="5" pname="f"/><note xml:id="u-note-26" dur="4" oct="5" pname="a"/><note xml:id="u-note-27" dur="4" oct="5" pname="c"/><note xml:id="u-note-28" dur="4" oct="5" pname="e"/></layer></staff>
+                  <staff xml:id="u-staff-8" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-8" n="1"><note xml:id="u-note-29" dur="4" oct="3" pname="a"/><note xml:id="u-note-30" dur="4" oct="3" pname="c"/><note xml:id="u-note-31" dur="4" oct="3" pname="e"/><note xml:id="u-note-32" dur="4" oct="3" pname="g"/></layer></staff>
+               </measure>
+               <sb xml:id="sb-1-5" n="1"/>
+               <measure xml:id="measure-5" n="5" facs="#zone-1-5">
+                  <staff xml:id="u-staff-9" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-9" n="1"><note xml:id="u-note-33" dur="4" oct="5" pname="g"/><note xml:id="u-note-34" dur="4" oct="5" pname="b"/><note xml:id="u-note-35" dur="4" oct="5" pname="d"/><note xml:id="u-note-36" dur="4" oct="5" pname="f"/></layer></staff>
+                  <staff xml:id="u-staff-10" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-10" n="1"><note xml:id="u-note-37" dur="4" oct="3" pname="b"/><note xml:id="u-note-38" dur="4" oct="3" pname="d"/><note xml:id="u-note-39" dur="4" oct="3" pname="f"/><note xml:id="u-note-40" dur="4" oct="3" pname="a"/></layer></staff>
+               </measure>
+               <measure xml:id="measure-6" n="6" facs="#zone-1-6">
+                  <staff xml:id="u-staff-11" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-11" n="1"><note xml:id="u-note-41" dur="4" oct="5" pname="a"/><note xml:id="u-note-42" dur="4" oct="5" pname="c"/><note xml:id="u-note-43" dur="4" oct="5" pname="e"/><note xml:id="u-note-44" dur="4" oct="5" pname="g"/></layer></staff>
+                  <staff xml:id="u-staff-12" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-12" n="1"><note xml:id="u-note-45" dur="4" oct="3" pname="c"/><note xml:id="u-note-46" dur="4" oct="3" pname="e"/><note xml:id="u-note-47" dur="4" oct="3" pname="g"/><note xml:id="u-note-48" dur="4" oct="3" pname="b"/></layer></staff>
+               </measure>
+               <measure xml:id="measure-7" n="7" facs="#zone-1-7">
+                  <staff xml:id="u-staff-13" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-13" n="1"><note xml:id="u-note-49" dur="4" oct="5" pname="b"/><note xml:id="u-note-50" dur="4" oct="5" pname="d"/><note xml:id="u-note-51" dur="4" oct="5" pname="f"/><note xml:id="u-note-52" dur="4" oct="5" pname="a"/></layer></staff>
+                  <staff xml:id="u-staff-14" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-14" n="1"><note xml:id="u-note-53" dur="4" oct="3" pname="d"/><note xml:id="u-note-54" dur="4" oct="3" pname="f"/><note xml:id="u-note-55" dur="4" oct="3" pname="a"/><note xml:id="u-note-56" dur="4" oct="3" pname="c"/></layer></staff>
+               </measure>
+               <measure xml:id="measure-8" n="8" facs="#zone-1-8" right="end">
+                  <staff xml:id="u-staff-15" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-15" n="1"><note xml:id="u-note-57" dur="4" oct="5" pname="c"/><note xml:id="u-note-58" dur="4" oct="5" pname="e"/><note xml:id="u-note-59" dur="4" oct="5" pname="g"/><note xml:id="u-note-60" dur="4" oct="5" pname="b"/></layer></staff>
+                  <staff xml:id="u-staff-16" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-16" n="1"><note xml:id="u-note-61" dur="4" oct="3" pname="e"/><note xml:id="u-note-62" dur="4" oct="3" pname="g"/><note xml:id="u-note-63" dur="4" oct="3" pname="b"/><note xml:id="u-note-64" dur="4" oct="3" pname="d"/></layer></staff>
+               </measure>
                </section>
             </score>
          </mdiv>
